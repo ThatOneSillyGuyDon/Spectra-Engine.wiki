@@ -1,4 +1,6 @@
-Welcome to the FE-Feather-Custom wiki!
+# Welcome to the FE-Feather-Custom wiki!
+
+## SScripting/Modding Info
 
 [**`[Custom Notetypes]`**](https://github.com/DEMOLITIONDON96/FE-Feather-Custom/wiki/Custom-Notetypes)
 

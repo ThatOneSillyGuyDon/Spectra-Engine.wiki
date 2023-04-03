@@ -6,6 +6,8 @@
 
 [**`[Custom Stages]`**](https://github.com/DEMOLITIONDON96/FE-Feather-Custom/wiki/Custom-Stages)
 
+[**`[Custom Events]`**](https://github.com/DEMOLITIONDON96/FE-Feather-Custom/wiki/Custom-Events)
+
 ## Source Code Info
 
 _More to come..._

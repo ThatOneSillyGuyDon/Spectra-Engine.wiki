@@ -33,4 +33,4 @@
 `noteString:String` - If you want your notetype to play an entirely different animation this variable should do the job _[Example: **newNote.noteString = 'hurt';**]_
 
 ## Below is a shortcut to the notetypes folder to see for yourself the functions and vars in action
-https://github.com/DEMOLITIONDON96/FE-Feather-Custom/tree/main/assets/data/notetypes
+https://github.com/DEMOLITIONDON96/FE-Feather-Custom/tree/master/assets/data/notetypes

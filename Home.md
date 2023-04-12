@@ -8,6 +8,8 @@
 
 [**`[Custom Events]`**](https://github.com/DEMOLITIONDON96/FE-Feather-Custom/wiki/Custom-Events)
 
+[**`[Custom Song Cards]`**](https://github.com/DEMOLITIONDON96/FE-Feather-Custom/wiki/Custom-Song-Cards)
+
 ## Source Code Info
 
 _More to come..._

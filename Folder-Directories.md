@@ -52,7 +52,7 @@ Directory is the same as you expect it to be, but your charts can be put in thes
 
 Idk how to make this anymore simple to understand, as that's literally the only thing different for how songs work on this engine
 
-In case you still need it, here you go: assets/songs
+In case you still need it, here you go: assets/songs/your-song
 
 Assets you can put in here:
 - your-song-your-difficulty.json

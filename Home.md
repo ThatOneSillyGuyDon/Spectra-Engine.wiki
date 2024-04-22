@@ -17,4 +17,5 @@ _More to come..._
 ## Other Info
 
 [**`[Health Icon Formatting]`**](https://github.com/DEMOLITIONDON96/FE-Feather-Custom/wiki/Health-Icons)
+
 [**`[Folder Directories]`**](https://github.com/DEMOLITIONDON96/Spectra-Engine/wiki/Folder-Directories)

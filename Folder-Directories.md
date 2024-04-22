@@ -51,3 +51,14 @@ So basically, everything you need to make a song playable is all merged into the
 Directory is the same as you expect it to be, but your charts can be put in these folders now
 
 Idk how to make this anymore simple to understand, as that's literally the only thing different for how songs work on this engine
+
+In case you still need it, here you go: assets/songs
+
+Assets you can put in here:
+- your-song-your-difficulty.json
+- Voices.ogg
+- Inst.ogg
+- VoicesBF.ogg
+- VoicesOpp.ogg
+- VoicesBF-custom-diff.ogg
+- VoicesOpp-custom-diff.ogg
